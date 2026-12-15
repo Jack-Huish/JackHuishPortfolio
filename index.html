@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jack Huish | Data Analyst Portfolio</title>
+<meta name="description" content="Data analytics student at Utah State. Python, SQL, predictive modeling and a full-stack app.">
+<meta property="og:title" content="Jack Huish | Data Analyst Portfolio">
+<meta property="og:description" content="Data analytics student at Utah State. Python, SQL, predictive modeling and a full-stack app.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--navy:#12213a;--blue:#2456c9;--ball:#d7f23a;--bg:#f6f8fb;--card:#fff;--text:#17233a;--muted:#55627a;--line:#dde3ed}
+@media(prefers-color-scheme:dark){:root{--blue:#8fb0ff;--bg:#0d1524;--card:#162135;--text:#e8edf7;--muted:#a7b3c9;--line:#2a3750}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15;margin:0 0 .6rem}
+h1{font-size:clamp(2.1rem,5.5vw,3.3rem)}h2{font-size:1.9rem}h3{font-size:1.3rem}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid #e8930c;outline-offset:3px}
+.wrap{width:min(1040px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:2}
+.dark{background:#12213a;color:#fff}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;padding:1.2rem 0}
+nav a{color:#fff;text-decoration:none;display:inline-block;padding:.25rem 0}
+nav div{display:flex;flex-wrap:wrap;gap:1.4rem}
+.hero{display:grid;grid-template-columns:1fr 260px;gap:3rem;align-items:center;padding:2.5rem 0 6rem}
+.hero p{color:#c9d3e8;max-width:36rem}
+.photo{aspect-ratio:4/5;border-radius:14px;background:#1d3052;display:grid;place-items:center;font:700 4rem "Space Grotesk",sans-serif;color:var(--ball);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{border:1px solid #56688c;border-radius:8px;padding:.65rem 1.1rem;color:#fff;background:transparent;text-decoration:none;font:600 .95rem system-ui,sans-serif;cursor:pointer}
+.btn.primary{background:var(--ball);border-color:var(--ball);color:#12213a}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;padding:1.5rem 2rem;margin-top:-3rem;box-shadow:0 12px 30px #0000001a}
+.skills h2{font-size:.9rem;color:var(--muted);margin:0 0 .25rem}.skills p{margin:0}
+section{padding-top:4rem}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:1.5rem}
+.project{display:flex;flex-direction:column;overflow:hidden}
+.project>div{padding:1.5rem}
+.project .visual{background:#8fa8d81f;border-bottom:1px solid var(--line);min-height:220px}
+.meta,.note{color:var(--muted);font-size:.9rem}
+.links{display:flex;flex-wrap:wrap;gap:1.2rem;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:6px;padding:0 .55rem;font-size:.85rem}
+.bars{list-style:none;padding:0;margin:.5rem 0 0}
+.bars li{display:grid;grid-template-columns:5rem 1fr 3.5rem;gap:.6rem;align-items:center;font-size:.9rem;margin:.45rem 0}
+.bars i{display:block;height:14px;width:var(--w);background:var(--blue);border-radius:0 4px 4px 0}
+.big{font:700 2.4rem "Space Grotesk",sans-serif;margin:0}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:start}
+.facts{padding:1.5rem}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.2rem}dt{color:var(--muted)}dd{margin:0}
+.facts .btn{background:#12213a;display:inline-block}
+footer{margin-top:4rem;border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.9rem}
+.study{max-width:760px}
+.table{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.5rem .8rem .5rem 0;border-bottom:1px solid var(--line)}
+@media(max-width:760px){.hero,.projects,.about{grid-template-columns:1fr}.hero{padding-top:1rem}.photo{max-width:200px;order:-1}.skills{grid-template-columns:1fr 1fr;padding:1.25rem}}
+@media(max-width:420px){.skills{grid-template-columns:1fr}}
+/* template polish */
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.dark{background:#141a2e}
+.pill{display:inline-block;border:1px solid #3b4766;border-radius:99px;padding:.2rem .8rem;font-size:.85rem}
+.pill::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#6ee7a0;margin-right:.5rem}
+.btn.primary{background:#3d50d8;border-color:#3d50d8;color:#fff}
+.photo{background:#222a42;border:1px solid #38425f;color:#aab6d3}
+.skills{font-size:.95rem}
+.project{box-shadow:0 8px 24px #1423420f}
+.project .visual{background:#eef1ff;padding:1.5rem 1.5rem 0;display:flex;min-height:250px}
+.project:nth-child(2) .visual{background:#ecfbf2}
+.window{width:100%;background:#fff;color:#17233a;border-radius:10px 10px 0 0;padding:.8rem 1.1rem 1rem;box-shadow:0 4px 18px #1423421a;--blue:#3d50d8}
+.window::before{content:"● ● ●";display:block;color:#c5ccda;font-size:.6rem;letter-spacing:2px;margin-bottom:.6rem}
+.tables{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.8rem}
+.tables span{border:1px solid #cfe9da;background:#f4fcf7;border-radius:8px;padding:.45rem .7rem;font-size:.85rem}
+.kind{display:inline-block;background:#e8ebff;color:#2b3698;border-radius:99px;padding:0 .7rem;font-weight:600;margin-right:.5rem}
+.court{background:radial-gradient(circle at 85% 15%,#2c3a86,#141a2e 60%)}
+.photo{position:relative}.photo img{position:absolute;inset:0}
+.projects{align-items:start}.bars.wide li{grid-template-columns:9rem 1fr 2.5rem}.window .meta{margin:.5rem 0 0}
+details{margin:1rem 0}summary{cursor:pointer;font-weight:600;color:var(--blue)}
+.statement{font-size:2.1rem}
+.lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:1.5rem}.lessons div{border-top:4px solid #3d50d8;padding-top:1rem}
+@media(max-width:760px){.lessons{grid-template-columns:1fr}.bars.wide li{grid-template-columns:7.5rem 1fr 2.5rem}}
+@media(max-width:760px){.hero .photo{width:220px;max-width:100%;justify-self:center}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="dark court"><nav class="wrap" aria-label="Main"><a href="#main"><strong>Jack Huish</strong></a><div><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</nav>
+<div class="wrap hero"><div>
+<p class="pill">Data analytics student at Utah State, graduating May 2028</p>
+<h1>I like finding the reason behind the result.</h1>
+<p>I’m Jack. I build models and apps, and I care just as much about explaining what they found in words anyone can use.</p>
+<div class="actions"><a class="btn primary" href="assets/Jack-Huish-Resume.pdf" download="Jack-Huish-Resume.pdf">Download resume</a><a class="btn" href="https://www.linkedin.com/in/jack-huish/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Jack-Huish" target="_blank" rel="noopener">GitHub</a></div>
+</div>
+<div class="photo"><img src="assets/headshot.jpg" width="720" height="900" alt="Jack Huish"></div>
+</div>
+</header>
+<main id="main" class="wrap">
+<div class="card skills">
+<div><h2>Languages</h2>
+<p>Python, SQL, TypeScript</p>
+</div>
+<div><h2>Data and visualization</h2>
+<p>Pandas, Plotnine, Tableau, Excel</p>
+</div>
+<div><h2>Infrastructure</h2>
+<p>AWS, Google Cloud, Supabase, Positron</p>
+</div>
+<div><h2>AI tools</h2>
+<p>Claude, Cursor</p>
+</div>
+</div>
+<section id="projects"><h2>Two questions I chased down</h2>
+<div class="projects">
+<article class="card project">
+<div class="visual"><div class="window"><strong>What predicts a Federer loss?</strong><ul class="bars wide" aria-label="Relative strength of each predictor"><li><span>Opponent’s ranking</span><span aria-hidden="true"><i style="--w:100%"></i></span><b>0.64</b></li>
+<li><span>Recent form</span><span aria-hidden="true"><i style="--w:58%"></i></span><b>0.37</b></li>
+<li><span>Federer’s age</span><span aria-hidden="true"><i style="--w:44%"></i></span><b>0.28</b></li>
+<li><span>Masters event</span><span aria-hidden="true"><i style="--w:38%"></i></span><b>0.24</b></li>
+<li><span>Head-to-head</span><span aria-hidden="true"><i style="--w:34%"></i></span><b>0.22</b></li>
+</ul>
+<p class="meta">Effect strength in the final model (standardized)</p>
+</div>
+</div>
+<div><p class="meta"><span class="kind">Class project</span>Fall 2026</p>
+<h3>When does Roger Federer lose?</h3>
+<p>Federer won about 83% of the matches I studied, so what was different about the rest? I tested five models in Python. Who he was facing and how he had been playing told me far more than the court he was on.</p>
+<ul class="tags"><li>Python</li>
+<li>scikit-learn</li>
+<li>PyMC</li>
+<li>Plotnine</li>
+</ul>
+
+<p class="links"><a href="assets/federer-report.pdf" download="Federer-Report.pdf">Download full report (PDF)</a></p>
+</div>
+</article>
+<article class="card project">
+<div class="visual"><div class="window"><strong>Built for 100+ users</strong><p class="meta">12-table relational SQL database, including:</p>
+<div class="tables"><span>User messaging</span><span>Polling</span><span>Friends list</span><span>User statistics</span></div>
+</div>
+</div>
+<div><p class="meta"><span class="kind">Solo project</span>May–Jul 2025</p>
+<h3>TheDailyDitto</h3>
+<p>Everyone has an opinion, and it’s more fun when you can see how yours stacks up. TheDailyDitto is a web and mobile app built around daily polls. I designed the database, set up the Supabase back end and built the React Native front end myself.</p>
+<ul class="tags" aria-label="Tools"><li>React Native</li>
+<li>Supabase</li>
+<li>SQL</li>
+</ul>
+<p class="links"><a href="https://www.thedailyditto.com" target="_blank" rel="noopener">Visit the live site</a></p>
+</div>
+</article>
+</div>
+</section>
+<section id="about" class="about"><div>
+<h2 class="statement">A loss usually has a reason, if you’re willing to look.</h2>
+<p>That’s what draws me to data. I play competitive chess, where going back over a lost game is how you get better. I like that a good analysis does the same thing: it swaps “I guess we got unlucky” for something you can actually work on.</p>
+<p>I’m studying data analytics in Utah State’s Huntsman School of Business, as part of the Huntsman Scholar honors program. I want to use it to help people make their next decision with more than a hunch.</p>
+</div>
+<aside id="contact" class="card facts"><h2>Contact</h2>
+<dl><dt>Based in</dt><dd>Logan, Utah</dd><dt>Graduating</dt><dd>May 2028</dd><dt>Focus</dt><dd>Data analytics</dd></dl>
+<p>Hiring a data analyst? I’d love to talk.</p>
+<p class="actions"><a class="btn" href="mailto:jack63791@gmail.com">Email Jack</a><button class="btn" id="copy" type="button" style="background:#2456c9">Copy email</button></p>
+</aside></section>
+<section><h2>What I’ve learned away from the keyboard</h2>
+<div class="lessons">
+<div><h3>Explain it simply</h3>
+<p>Coaching tennis to teenagers, I learned that advice only counts if the player can use it on the next point.</p>
+</div>
+<div><h3>Watch the numbers</h3>
+<p>As co-president of the USU Tennis Club, I run a $5,000 budget across 10+ tournaments a year, and we’ve finished ahead every semester.</p>
+</div>
+<div><h3>Test what works</h3>
+<p>Selling door to door, I tracked my pitches to see which approaches actually landed, then used more of those.</p>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> Jack Huish</div>
+</footer>
+<script>
+document.querySelector('#year').textContent = new Date().getFullYear();
+const copy = document.querySelector('#copy');
+if (copy) copy.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText('jack63791@gmail.com');
+    copy.textContent = 'Email copied';
+  } catch {
+    copy.textContent = 'jack63791@gmail.com';
+  }
+});
+</script>
+</body>
+</html>
